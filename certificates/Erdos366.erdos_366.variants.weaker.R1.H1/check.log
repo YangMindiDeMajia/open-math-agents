@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Erdos366Wide.noPairToTrillion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos366Wide.weak_iff_above_trillion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos366Wide.not_R1_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos366Wide.weak_iff_R1_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Erdos366H1
